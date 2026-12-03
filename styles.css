@@ -1,0 +1,43 @@
+* {
+    box-sizing: border-box;
+    /* padding stays inside an element's width */
+}
+
+body {
+    margin: 0;
+}
+
+/* page background, text color, and body font */
+body {
+    background-color: #FFF8F1;
+    color: #3B1F26;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* all headings use the warm serif font */
+h1,
+h2,
+h3 {
+    font-family: 'Fraunces', serif;
+    line-height: 1.2;
+}
+
+/* for links no underline, same color as the text around them */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* for lists remove the bullet points (want to customize list styling) */
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* make sure images never overflow their container */
+img {
+    max-width: 100%;
+}
