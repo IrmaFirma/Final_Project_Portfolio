@@ -1,11 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Irma Preldzic</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    
+
+    <!-- website navigation -->
+    <header class="site-header">
+        <nav class="nav">
+            <a href="#home" class="nav_logo">Irma Preldzic</a>
+            <ul class="nav_links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- hero section -->
+        <section id="home" class="hero">
+            <div class="hero_text">
+                <p class="hero_label">Hi, I'm</p>
+                <h1 class="hero_name">Irma Preldzic</h1>
+
+                <!-- TODO: typing animation -->
+                <p class="hero_typing" id="typing">Computer Science @ NYUAD</p>
+
+                <div class="hero_buttons">
+                    <a href="#projects" class="btn btn-filled">View my Comms Lab work</a>
+                    <a href="#about" class="btn btn-outline">About me</a>
+                </div>
+            </div>
+
+            <div class="hero_photo">
+                <img src="assets/irma.jpg">
+            </div>
+        </section>
+
+        <!-- about section -->
+        <section id="about" class="about">
+            <h2 class="section-title">About</h2>
+            <div class="about_grid">
+                <div class="about_bio">
+                    <p>Class of 2029 CS major, minoring in Interactive Media, from Bosnia and Herzegovina.
+                        I work at the Interactive Media Lab and plan
+                        to pursue a Master's while working as a Software Engineer.</p>
+                    <ul class="tags">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>C++</li>
+                        <li>Python</li>
+                        <li>Flutter - Dart</li>
+                    </ul>
+                </div>
+
+                <!-- quick facts card -->
+                <div class="facts">
+                    <h3>Quick facts</h3>
+                    <ul class="facts_list">
+                        <li><span class="facts_label">Class of</span><span class="facts_value">2029</span></li>
+                        <li><span class="facts_label">From</span><span class="facts_value">Bosnia and Herzegovina</span>
+                        </li>
+                        <li><span class="facts_label">Studying</span><span class="facts_value">CS + Interactive
+                                Media</span></li>
+                        <li><span class="facts_label">Works at</span><span class="facts_value">Interactive Media
+                                Lab</span></li>
+                        <li><span class="facts_label">Favorite cities</span><span class="facts_value">New York, Berlin,
+                                Sarajevo, Abu Dhabi</span></li>
+                        <li><span class="facts_label">Fuel</span><span class="facts_value">Berries Crunch Delight
+                                yoghurt</span></li>
+                    </ul>
+                </div>
+
+            </div>
+            <blockquote class="quote">"The energy you put out is the energy you get back."</blockquote>
+        </section>
+
+        <!-- projects section -->
+        <section id="projects" class="projects">
+            <h2 class="section-title">Communications Lab Work</h2>
+
+            <div class="projects_grid">
+                <article class="card">
+                    <span class="card_number">01</span>
+                    <h3 class="card_title">Trapped</h3>
+                    <p class="card_type">Movie promotion</p>
+                    <div class="card_thumb">thumbnail</div>
+                    <p class="card_desc">TODO: what I built and what I learned.</p>
+                    <a href="#" class="card_link">View project on Github</a>
+                </article>
+
+                <article class="card">
+                    <span class="card_number">02</span>
+                    <h3 class="card_title">Interactive Comic</h3>
+                    <p class="card_type">Interactive comic</p>
+                    <div class="card_thumb">thumbnail</div>
+                    <p class="card_desc">TODO: what I built and what I learned.</p>
+                    <a href="#" class="card_link">View project on GitHub</a>
+                </article>
+
+                <article class="card">
+                    <span class="card_number">03</span>
+                    <h3 class="card_title">Murder Mystery</h3>
+                    <p class="card_type">Audio Project</p>
+                    <div class="card_thumb">thumbnail</div>
+                    <p class="card_desc">TODO:what I built and what I learned.</p>
+                    <a href="#" class="card_link">View project on GitHub</a>
+                </article>
+
+                <article class="card">
+                    <span class="card_number">04</span>
+                    <h3 class="card_title">Day in the Life</h3>
+                    <p class="card_type">Interactive and Blackmagic Pro Camera</p>
+                    <div class="card_thumb">thumbnail</div>
+                    <p class="card_desc">TODO: what I built and what I learned.</p>
+                    <a href="#" class="card_link">View project on GitHub</a>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- footer section and contact info -->
+    <footer id="contact" class="footer">
+        <h2>Let's connect.</h2>
+        <ul class="footer_links">
+            <li><a href="#">Email</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">GitHub</a></li>
+        </ul>
+
+        <!-- TODO: real time clocks from my favorite cities -->
+        <div class="clocks">
+            <div class="clock"><span>Abu Dhabi</span><time id="clock-abudhabi">--:--</time></div>
+            <div class="clock"><span>New York</span><time id="clock-newyork">--:--</time></div>
+            <div class="clock"><span>Berlin</span><time id="clock-berlin">--:--</time></div>
+            <div class="clock"><span>Sarajevo</span><time id="clock-sarajevo">--:--</time></div>
+        </div>
+
+        <p class="footer_credit">Designed and built by Irma, 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
