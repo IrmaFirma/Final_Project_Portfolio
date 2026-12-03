@@ -41,3 +41,49 @@ ul {
 img {
     max-width: 100%;
 }
+
+/* navigation section styling */
+
+/* the bar stays at the top while scrolling */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #FFF8F1;
+    border-bottom: 1px solid #EBD6CE;
+}
+
+/* logo on the left, links on the right */
+.nav {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_logo {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* puts the three links in a row with space between them */
+.nav_links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav_links a {
+    font-weight: 500;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+/* on hover text turns another color and an underline appears */
+.nav_links a:hover {
+    color: #C93B56;
+    border-bottom-color: #E8576F;
+}
