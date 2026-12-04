@@ -266,7 +266,7 @@ dashed border */
     text-align: right;
 }
 
-/* big pull-quote under the bio and facts */
+/* big quote under the bio and facts */
 .quote {
     margin: 64px 0 0;
     padding: 32px;
@@ -276,4 +276,83 @@ dashed border */
     font-size: clamp(20px, 3vw, 30px);
     line-height: 1.3;
     text-align: center;
+}
+
+/* projects section styling */
+
+/* 2x2 grid of project cards */
+.projects_grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+/* each project card has content 
+which is stacked vertically (column) */
+.card {
+    background-color: #FFFFFF;
+    border: 1.5px solid #EBD6CE;
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+/* hover: card lifts up, border turns strawberry color, soft pink shadow */
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #E8576F;
+    box-shadow: 0 12px 24px rgba(232, 87, 111, 0.15);
+}
+
+/* big number 01, 02, 03, 04 */
+.card_number {
+    font-family: 'Fraunces', serif;
+    font-size: 32px;
+    color: #C93B56;
+}
+
+.card_title {
+    font-size: 24px;
+    margin: 8px 0 4px;
+}
+
+/* small label under the title (technologies used) */
+.card_type {
+    font-family: monospace;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #7A5A60;
+    margin: 0 0 16px;
+}
+
+/* box where the screenshot of the site goes */
+.card_thumb {
+    height: 160px;
+    margin-bottom: 16px;
+    background-color: #F9D5DC;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #C93B56;
+    overflow: hidden;
+}
+
+/* so flex-grow makes the description take the leftover space,
+so every "View project" link sits at the bottom of its card */
+.card_desc {
+    flex-grow: 1;
+    margin: 0 0 16px;
+}
+
+.card_link {
+    font-weight: 700;
+    color: #C93B56;
+}
+
+.card_link:hover {
+    text-decoration: underline;
 }
