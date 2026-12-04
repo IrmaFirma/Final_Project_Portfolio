@@ -312,12 +312,10 @@ which is stacked vertically (column) */
     padding: 32px;
     display: flex;
     flex-direction: column;
-    transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
 }
 
-/* hover: card lifts up, border turns strawberry color, soft pink shadow */
+/* hover: card border turns strawberry color, soft pink shadow behind */
 .card:hover {
-    transform: translateY(-6px);
     border-color: #E8576F;
     box-shadow: 0 12px 24px rgba(232, 87, 111, 0.15);
 }
