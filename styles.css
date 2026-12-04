@@ -232,6 +232,7 @@ pink shadow just for now as a placeholder */
 /* some facts about Irma card with a 
 dashed border */
 .facts {
+    position: relative;
     background-color: #FFFFFF;
     border: 1.5px dashed #E8576F;
     border-radius: 16px;
@@ -264,6 +265,21 @@ dashed border */
 .facts_value {
     font-weight: 700;
     text-align: right;
+}
+
+/* yoghurt cup sits tilted on the top right corner of the card */
+.facts_yoghurt {
+    position: absolute;
+    top: -48px;
+    right: -16px;
+    width: 120px;
+    transform: rotate(12deg);
+    transition: transform 0.3s;
+}
+
+/* little wiggle animation when hovering over the card */
+.facts:hover .facts_yoghurt {
+    transform: rotate(4deg) translateY(-6px);
 }
 
 /* big quote under the bio and facts */
