@@ -330,15 +330,22 @@ which is stacked vertically (column) */
 
 /* box where the screenshot of the site goes */
 .card_thumb {
-    height: 160px;
+    aspect-ratio: 16 / 9;
     margin-bottom: 16px;
-    background-color: #F9D5DC;
     border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
     color: #C93B56;
     overflow: hidden;
+}
+
+/* shows the whole screenshot of the websites
+without cropping or stretching */
+.card_thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 /* so flex-grow makes the description take the leftover space,
