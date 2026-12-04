@@ -87,3 +87,106 @@ img {
     color: #C93B56;
     border-bottom-color: #E8576F;
 }
+
+/* shared section container */
+
+/* the hero, about, and projects sections share the same width and spacing */
+.hero,
+.about,
+.projects {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 64px 32px;
+}
+
+/* hero section styling */
+
+/* two columns added and text on the left and photo on the right */
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 32px;
+    align-items: center;
+    min-height: calc(100vh - 70px);
+}
+
+/* the small label above the full name */
+.hero_label {
+    font-family: monospace;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #C93B56;
+    margin: 0 0 8px;
+}
+
+/* big Irma Preldzic, shrinks and 
+grows with the screen width */
+.hero_name {
+    font-size: clamp(44px, 7vw, 76px);
+    margin: 0 0 16px;
+}
+
+/* TODO */
+.hero_typing {
+    font-size: 21px;
+    color: #7A5A60;
+    margin: 0 0 32px;
+    min-height: 2em;
+}
+
+/* two buttons are side by side */
+.hero_buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+/* shared style buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 999px;
+    font-weight: 700;
+    border: 2px solid #C93B56;
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+/* filled in entirely pink button */
+.btn-filled {
+    background-color: #C93B56;
+    color: #FFFFFF;
+}
+
+/* outlined background color button */
+.btn-outline {
+    background-color: transparent;
+    color: #C93B56;
+}
+
+/* hover so both buttons lift up a little */
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-filled:hover {
+    background-color: #3B1F26;
+    border-color: #3B1F26;
+}
+
+.btn-outline:hover {
+    background-color: #F9D5DC;
+}
+
+/* photo and behing it is a soft shape with a 
+pink shadow just for now as a placeholder */
+.hero_photo img {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 58% 42% 55% 45% / 48% 55% 45% 52%;
+    box-shadow: 16px 16px 0 #F9D5DC;
+}
