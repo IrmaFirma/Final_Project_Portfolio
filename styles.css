@@ -377,3 +377,77 @@ so every "View project" link sits at the bottom of its card */
 .card_link:hover {
     text-decoration: underline;
 }
+
+/* footer section styling */
+
+/* darker background of the section */
+.footer {
+    background-color: #3B1F26;
+    color: #FFF8F1;
+    padding: 64px 32px 32px;
+    text-align: center;
+}
+
+.footer h2 {
+    font-size: 32px;
+    margin: 0 0 16px;
+}
+
+/* the three ways to contact and 
+their links in a row */
+.footer_links {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 32px;
+}
+
+/* yellow underline, turns pink on hover */
+.footer_links a {
+    padding-bottom: 2px;
+    border-bottom: 2px solid #F2C57C;
+    transition: color 0.2s;
+}
+
+.footer_links a:hover {
+    color: #E8576F;
+}
+
+/* three city clocks side by side, centered on the page */
+.clocks {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 600px;
+    margin: 0 auto 32px;
+}
+
+/* each clock is a small box */
+.clock {
+    background-color: rgba(255, 248, 241, 0.08);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+/* city name on top */
+.clock span {
+    display: block;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* time underneath in a different 
+placeholder font and yellow */
+.clock time {
+    display: block;
+    font-family: monospace;
+    font-size: 26px;
+    color: #E8576F;
+}
+
+/* by Irma line at bottom */
+.footer_credit {
+    font-size: 14px;
+    opacity: 0.7;
+    margin: 0;
+}
