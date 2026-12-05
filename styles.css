@@ -282,6 +282,30 @@ dashed border */
     text-align: center;
 }
 
+/* dark about section (same color as the footer) */
+
+/* full width dark background behind the about section,
+the section itself stays centered inside it */
+.about_container {
+    background-color: #3B1F26;
+}
+
+/* the title and bio text turn cream so they can be read on dark */
+.about_container .section-title,
+.about_container .about_bio p {
+    color: #FFF8F1;
+}
+
+/* Pindo is black, so he gets a white outline to stand out on dark background */
+.about_container .sticker_cat {
+    filter:
+        drop-shadow(2px 0 0 #FFF8F1)
+        drop-shadow(-2px 0 0 #FFF8F1)
+        drop-shadow(0 2px 0 #FFF8F1)
+        drop-shadow(0 -2px 0 #FFF8F1)
+        drop-shadow(0 8px 10px rgba(0, 0, 0, 0.35));
+}
+
 /* projects section styling */
 
 /* 2x2 grid of project cards */
