@@ -29,3 +29,33 @@ stickerSounds.forEach(function (item) {
         sound.play().catch(function () { });
     });
 });
+
+/* live clocks for my favorite cities */
+
+// each clock, the id of its <time> element and its time zone
+const cityClocks = [
+    { id: 'clock-abudhabi', timeZone: 'Asia/Dubai' },
+    { id: 'clock-newyork', timeZone: 'America/New_York' },
+    { id: 'clock-berlin', timeZone: 'Europe/Berlin' }
+];
+
+// finds the current time in each city and writes it into the page
+function updateClocks() {
+    const now = new Date();
+
+    cityClocks.forEach(function (city) {
+        const element = document.getElementById(city.id);
+
+        // en-GB gives a 24 hour format like 16:11
+        element.textContent = now.toLocaleTimeString('en-GB', {
+            timeZone: city.timeZone,
+            hour: '2-digit',
+            minute: '2-digit'
+        });
+    });
+}
+
+// run once right away so the dashes disappear immediately,
+// then again every second so the minute changes on time
+updateClocks();
+setInterval(updateClocks, 1000);
