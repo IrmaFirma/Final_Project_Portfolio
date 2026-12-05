@@ -178,19 +178,6 @@ grows with the screen width */
     background-color: #F9D5DC;
 }
 
-/* photo and behing it is a soft shape with a 
-pink shadow just for now as a placeholder */
-.hero_photo img {
-    display: block;
-    width: 100%;
-    max-width: 380px;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
-    margin: 0 auto;
-    border-radius: 58% 42% 55% 45% / 48% 55% 45% 52%;
-    box-shadow: 16px 16px 0 #F9D5DC;
-}
-
 /* about section styling */
 
 /* title used by the about and projects sections */
@@ -284,6 +271,7 @@ dashed border */
 
 /* big quote under the bio and facts */
 .quote {
+    position: relative;
     margin: 64px 0 0;
     padding: 32px;
     background-color: #F9D5DC;
@@ -314,7 +302,7 @@ which is stacked vertically (column) */
     flex-direction: column;
 }
 
-/* hover: card border turns strawberry color, soft pink shadow behind */
+/* hover card border turns strawberry color, soft pink shadow behind */
 .card:hover {
     border-color: #E8576F;
     box-shadow: 0 12px 24px rgba(232, 87, 111, 0.15);
@@ -450,4 +438,83 @@ placeholder font and yellow */
     font-size: 14px;
     opacity: 0.7;
     margin: 0;
+}
+
+/* sticker styling */
+
+/* these elements need position relative so stickers
+can be placed relative to them */
+.projects,
+.hero_photo {
+    position: relative;
+}
+
+/* shared sticker look with soft shadow, slight tilt */
+.sticker {
+    position: absolute;
+    z-index: 3;
+    transform: rotate(-8deg);
+    filter:
+        drop-shadow(0 8px 10px rgba(59, 31, 38, 0.25));
+    transition: transform 0.3s;
+}
+
+/* little wiggle animation when hovering over a sticker */
+.sticker:hover {
+    transform: rotate(3deg) scale(1.08);
+}
+
+/* Pindo cat sitting on top of the quote box */
+.sticker_cat {
+    width: 170px;
+    left: 48px;
+    bottom: 100%;
+    margin-bottom: -14px;
+    transform: rotate(0deg);
+}
+
+/* irma's childhood Care Bear next to the "Today's Menu" title */
+.sticker_bear {
+    width: 110px;
+    top: 14px;
+    right: 40px;
+    transform: rotate(8deg);
+}
+
+/* hero photos as two stamp Canva edited photos overlapping each other */
+
+/* the "box" that holds both photos, they are placed inside it */
+.hero_photo {
+    height: 400px;
+}
+
+/* soft shadow that follows the stamp edge */
+.hero_stamp {
+    position: absolute;
+    filter: drop-shadow(0 8px 14px rgba(59, 31, 38, 0.25));
+    transition: transform 0.3s;
+}
+
+/* irma as a kid, on the left and slightly behind */
+.hero_stamp_minime {
+    width: 230px;
+    left: 0;
+    bottom: 0;
+    z-index: 1;
+    transform: rotate(-7deg);
+}
+
+/* irma now, on the right and in front */
+.hero_stamp_irma {
+    width: 270px;
+    right: 0;
+    top: 0;
+    z-index: 2;
+    transform: rotate(5deg);
+}
+
+/* on hover photo straightens up, lifts a little and comes to the front */
+.hero_stamp:hover {
+    z-index: 3;
+    transform: rotate(0deg) translateY(-8px) scale(1.04);
 }
