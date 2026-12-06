@@ -17,10 +17,12 @@ stickerSounds.forEach(function (item) {
     sound.volume = 0.6;
 
     // pointerenter works for mouse hover and for taps on phones
+    // learned about pointerenter from https://developer.mozilla.org/en-US/docs/Web/API/Element/pointerenter_event 
     sticker.addEventListener('pointerenter', function () {
         // don't restart the sound if it's still playing
         if (!sound.paused) return;
 
+        // learned about currentTime from https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement/currentTime
         sound.currentTime = 0;
 
         // the browser can refuse to play the sound if the 
@@ -40,13 +42,17 @@ const cityClocks = [
 ];
 
 // finds the current time in each city and writes it into the page
+// watched this video about Date() https://youtu.be/GmwNPEZict4?si=LQyQCuu3qxkjezcv 
 function updateClocks() {
+
+    // learned about Date() from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date 
     const now = new Date();
 
     cityClocks.forEach(function (city) {
         const element = document.getElementById(city.id);
 
         // en-GB gives a 24 hour format like 16:00
+        // learned about toLocaleTimeString() from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleTimeString
         element.textContent = now.toLocaleTimeString('en-GB', {
             timeZone: city.timeZone,
             hour: '2-digit',
@@ -58,4 +64,6 @@ function updateClocks() {
 // run once right away so the dashes disappear immediately,
 // then again every second so the minute changes on time
 updateClocks();
+
+// learned about setinterval() from https://developer.mozilla.org/en-US/docs/Web/API/Window/setInterval
 setInterval(updateClocks, 1000);

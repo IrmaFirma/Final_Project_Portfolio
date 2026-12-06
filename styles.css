@@ -1,3 +1,8 @@
+/* padding stays inside an element's width */
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
 }
@@ -22,10 +27,12 @@ h3 {
 /* for links no underline, same color as the text around them */
 a {
     color: inherit;
+    /* learned about text-decoration from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-decoration */
     text-decoration: none;
 }
 
 /* for lists remove the bullet points */
+/* learned how to remove bullet points from https://stackoverflow.com/questions/59514381/remove-dots-from-list-in-css */
 ul {
     list-style: none;
     margin: 0;
@@ -65,6 +72,8 @@ img {
 }
 
 /* puts the three links in a row with space between them */
+
+/* learned about flex https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/display */
 .nav_links {
     display: flex;
     gap: 32px;
@@ -82,6 +91,7 @@ img {
     color: #C93B56;
     border-bottom-color: #E8576F;
 }
+
 
 /* shared section container */
 
@@ -102,6 +112,8 @@ img {
     grid-template-columns: 1.2fr 1fr;
     gap: 32px;
     align-items: center;
+
+    /* learned about calc() from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/calc */
     min-height: calc(100vh - 70px);
 }
 
@@ -118,6 +130,8 @@ img {
 /* big Irma Preldzic, shrinks and 
 grows with the screen width */
 .hero_name {
+
+    /* learned about clamp() from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/clamp */
     font-size: clamp(44px, 7vw, 76px);
     margin: 0 0 16px;
 }
@@ -132,6 +146,7 @@ grows with the screen width */
 /* two buttons are side by side */
 .hero_buttons {
     display: flex;
+    /* learned about flex-wrap from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-wrap */
     flex-wrap: wrap;
     gap: 16px;
 }
@@ -261,12 +276,16 @@ value on the right */
 }
 
 /* little wiggle animation when hovering over the card */
+
+/* learned about rotate() from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/rotate */
+/* translate documentation where I did more research https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/translate */
 .facts:hover .facts_yoghurt {
     transform: rotate(4deg) translateY(-6px);
 }
 
 /* big quote under the bio and facts */
 .quote {
+    /* about position relative https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position */
     position: relative;
     margin: 64px 0 0;
     padding: 32px;
@@ -293,6 +312,9 @@ the section itself stays centered inside it */
 }
 
 /* Pindo is black, so he gets a white outline to stand out on dark background */
+
+/* learned about filter from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/filter */
+/* learned about drop shadow from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/drop-shadow */
 .about_container .sticker_cat {
     filter:
         drop-shadow(2px 0 0 #FFF8F1)
@@ -424,6 +446,7 @@ their links in a row */
 /* three city clocks side by side, centered on the page */
 .clocks {
     display: grid;
+    /* learned about repeat() https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/repeat */
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
     max-width: 600px;
@@ -537,5 +560,7 @@ can be placed relative to them */
 /* on hover photo straightens up, lifts a little and comes to the front */
 .hero_stamp:hover {
     z-index: 3;
+
+    /* learned about scale https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/scale */
     transform: rotate(0deg) translateY(-8px) scale(1.04);
 }
