@@ -46,7 +46,7 @@ function updateClocks() {
     cityClocks.forEach(function (city) {
         const element = document.getElementById(city.id);
 
-        // en-GB gives a 24 hour format like 16:11
+        // en-GB gives a 24 hour format like 16:00
         element.textContent = now.toLocaleTimeString('en-GB', {
             timeZone: city.timeZone,
             hour: '2-digit',
