@@ -564,3 +564,99 @@ can be placed relative to them */
     /* learned about scale https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/scale */
     transform: rotate(0deg) translateY(-8px) scale(1.04);
 }
+
+/* resizing for all screen sizes */
+
+/* learned more about media queries here: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using */
+@media (max-width: 800px) {
+
+    /* for less spacing on the sides */
+    .nav {
+        padding: 16px 20px;
+    }
+
+    .hero,
+    .about,
+    .projects {
+        padding: 40px 20px;
+    }
+
+    /* smaller navigation so the logo 
+    and links fit in one row */
+    .nav_logo {
+        font-size: 18px;
+    }
+
+    .nav_links {
+        gap: 16px;
+    }
+
+    /* two columns become one */
+    .hero,
+    .about_grid,
+    .projects_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .about_grid {
+        gap: 64px;
+    }
+
+    /* smaller stamps in a smaller box */
+    .hero_photo {
+        width: 100%;
+        max-width: 400px;
+        height: 330px;
+        margin: 0 auto;
+    }
+
+    .hero_stamp_irma {
+        width: 200px;
+    }
+
+    .hero_stamp_minime {
+        width: 170px;
+    }
+
+    /* more room above the quote and smaller Pindo cat so 
+    he doesn't sit on the facts card */
+    .quote {
+        margin-top: 112px;
+    }
+
+    .sticker_cat {
+        width: 140px;
+    }
+
+    /* stickers pulled in so they stay on the screen */
+    .facts_yoghurt {
+        right: 0;
+    }
+
+    .sticker_bear {
+        width: 80px;
+        right: 12px;
+    }
+
+    /* the projects title leaves room for the bear */
+    .section-title {
+        font-size: 30px;
+    }
+
+    .projects .section-title {
+        padding-right: 90px;
+    }
+
+    /* smaller clocks so three fit in a row */
+    .clock {
+        padding: 16px 4px;
+    }
+
+    .clock time {
+        font-size: 22px;
+    }
+}
