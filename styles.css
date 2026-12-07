@@ -564,6 +564,12 @@ can be placed relative to them */
     /* learned about scale https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/scale */
     transform: rotate(0deg) translateY(-8px) scale(1.04);
 }
+#resume-link {
+    color: #FFF8F1;
+    font-weight: 500;
+    border-bottom: 2px solid #F2C57C;
+    transition: color 0.2s;
+}
 
 /* resizing for all screen sizes */
 
