@@ -19,6 +19,7 @@ stickerSounds.forEach(function (item) {
     // pointerenter works for mouse hover and for taps on phones
     // learned about pointerenter from https://developer.mozilla.org/en-US/docs/Web/API/Element/pointerenter_event 
     sticker.addEventListener('pointerenter', function () {
+        
         // don't restart the sound if it's still playing
         if (!sound.paused) return;
 
