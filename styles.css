@@ -3,10 +3,6 @@
     box-sizing: border-box;
 }
 
-body {
-    margin: 0;
-}
-
 /* page background, text color, and body font */
 body {
     background-color: #FFF8F1;
@@ -14,6 +10,14 @@ body {
     font-family: 'DM Sans', sans-serif;
     font-size: 16px;
     line-height: 1.6;
+    margin: 0;
+}
+
+/* smooth scrolling when clicking links that jump to a section,
+and extra space at the top so the sticky navigation bar doesn't cover the section titles */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
 }
 
 /* all headings use the serif font */
@@ -317,11 +321,7 @@ the section itself stays centered inside it */
 /* learned about drop shadow from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/filter-function/drop-shadow */
 .about_container .sticker_cat {
     filter:
-        drop-shadow(2px 0 0 #FFF8F1)
-        drop-shadow(-2px 0 0 #FFF8F1)
-        drop-shadow(0 2px 0 #FFF8F1)
-        drop-shadow(0 -2px 0 #FFF8F1)
-        drop-shadow(0 8px 10px rgba(0, 0, 0, 0.35));
+        drop-shadow(2px 0 0 #FFF8F1) drop-shadow(-2px 0 0 #FFF8F1) drop-shadow(0 2px 0 #FFF8F1) drop-shadow(0 -2px 0 #FFF8F1) drop-shadow(0 8px 10px rgba(0, 0, 0, 0.35));
 }
 
 /* projects section styling */
@@ -564,6 +564,7 @@ can be placed relative to them */
     /* learned about scale https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/scale */
     transform: rotate(0deg) translateY(-8px) scale(1.04);
 }
+
 #resume-link {
     color: #FFF8F1;
     font-weight: 500;
