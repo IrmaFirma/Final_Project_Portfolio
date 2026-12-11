@@ -4,7 +4,7 @@
 // sound file that goes with it
 const stickerSounds = [
     { selector: '.sticker_cat', file: 'assets/meow.mp3' },
-    { selector: '.facts_yoghurt', file: 'assets/bite.mp3' },
+    { selector: '.facts_yogurt', file: 'assets/bite.mp3' },
     { selector: '.sticker_bear', file: 'assets/cute.mp3' }
 ];
 

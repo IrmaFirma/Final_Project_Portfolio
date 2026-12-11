@@ -269,8 +269,8 @@ value on the right */
     text-align: right;
 }
 
-/* yoghurt cup sits tilted on the top right corner of the card */
-.facts_yoghurt {
+/* yogurt cup sits tilted on the top right corner of the card */
+.facts_yogurt {
     position: absolute;
     top: -48px;
     right: -16px;
@@ -283,7 +283,7 @@ value on the right */
 
 /* learned about rotate() from https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/rotate */
 /* translate documentation where I did more research https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/translate */
-.facts:hover .facts_yoghurt {
+.facts:hover .facts_yogurt {
     transform: rotate(4deg) translateY(-6px);
 }
 
@@ -640,7 +640,7 @@ can be placed relative to them */
     }
 
     /* stickers pulled in so they stay on the screen */
-    .facts_yoghurt {
+    .facts_yogurt {
         right: 0;
     }
 
